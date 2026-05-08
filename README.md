@@ -106,6 +106,3 @@ Foi criada a classe `Conversor` contendo versões sobrecarregadas do método `co
 - Java
 - Eclipse IDE
 ---
-
-# Autor
-Desenvolvido para estudos e prática de Java e Programação Orientada a Objetos.
